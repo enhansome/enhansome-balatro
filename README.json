@@ -19,7 +19,7 @@
             "open_issues": 151,
             "owner": "blake502",
             "repo": "balatro-mobile-maker",
-            "stars": 1783,
+            "stars": 1784,
             "topics": [
               "android",
               "balatro",
@@ -156,7 +156,7 @@
             "id": 763729206,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-27T15:12:17Z",
+            "last_commit": "2026-11-28T11:14:22Z",
             "open_issues": 0,
             "owner": "kleinfreund",
             "repo": "balatrolator",
@@ -1741,7 +1741,7 @@
                     "open_issues": 2,
                     "owner": "xioxin",
                     "repo": "BalatroMods",
-                    "stars": 11,
+                    "stars": 12,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -5561,7 +5561,7 @@
                     "open_issues": 1,
                     "owner": "Nitablade",
                     "repo": "Balatro_ProperRussian",
-                    "stars": 127,
+                    "stars": 126,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -5645,7 +5645,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:14:05.677Z",
+    "last_updated": "2026-11-28T22:36:31.601Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Balatro Mods and Tools",
