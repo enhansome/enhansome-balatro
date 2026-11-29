@@ -19,7 +19,7 @@
             "open_issues": 151,
             "owner": "blake502",
             "repo": "balatro-mobile-maker",
-            "stars": 1784,
+            "stars": 1785,
             "topics": [
               "android",
               "balatro",
@@ -479,11 +479,11 @@
             "id": 727742435,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T20:39:08Z",
-            "open_issues": 119,
+            "last_commit": "2026-11-29T11:36:42Z",
+            "open_issues": 118,
             "owner": "Steamodded",
             "repo": "smods",
-            "stars": 1024,
+            "stars": 1025,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:35.075Z"
@@ -1148,7 +1148,7 @@
                     "open_issues": 1,
                     "owner": "Steamodded",
                     "repo": "examples",
-                    "stars": 30,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -1169,7 +1169,7 @@
                     "open_issues": 1,
                     "owner": "Steamodded",
                     "repo": "examples",
-                    "stars": 30,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -1190,7 +1190,7 @@
                     "open_issues": 1,
                     "owner": "Steamodded",
                     "repo": "examples",
-                    "stars": 30,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -2294,7 +2294,7 @@
                     "open_issues": 1,
                     "owner": "Steamodded",
                     "repo": "examples",
-                    "stars": 30,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -3490,6 +3490,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "Lynverse Jokers",
+                  "description": "A pack with 30 Jokers of lovely ladies! by @AlexyoTheFirst",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Lynverse Jokers Balatro mod GitHub! Featuring 30 new jokers based on AU versions of Lyn Selensi and some other cute girls :)",
+                    "homepage": null,
+                    "id": 1468024159,
+                    "language": "Lua",
+                    "license": "GPL-3.0",
+                    "last_commit": "2026-11-24T04:13:12Z",
+                    "open_issues": 0,
+                    "owner": "AlexyoTheFirst",
+                    "repo": "Lynverse-Jokers",
+                    "stars": 1,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-25T01:03:49.665Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Mor jokers",
                   "description": "discord - Adds mor jokers. by @Morpline and @Blizzow",
                   "children": [],
@@ -3724,27 +3745,6 @@
                     ]
                   },
                   "first_seen": "2026-11-26T00:40:01.191Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Lynverse Jokers",
-                  "description": "A pack with 30 Jokers of lovely ladies! by @AlexyoTheFirst",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Lynverse Jokers Balatro mod GitHub! Featuring 30 new jokers based on AU versions of Lyn Selensi and some other cute girls :)",
-                    "homepage": null,
-                    "id": 1468024159,
-                    "language": "Lua",
-                    "license": "GPL-3.0",
-                    "last_commit": "2026-11-24T04:13:12Z",
-                    "open_issues": 0,
-                    "owner": "AlexyoTheFirst",
-                    "repo": "Lynverse-Jokers",
-                    "stars": 0,
-                    "topics": []
-                  },
-                  "first_seen": "2026-11-25T01:03:49.665Z"
                 },
                 {
                   "node_type": "item",
@@ -4401,11 +4401,11 @@
             "id": 727742435,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T20:39:08Z",
-            "open_issues": 119,
+            "last_commit": "2026-11-29T11:36:42Z",
+            "open_issues": 118,
             "owner": "Steamodded",
             "repo": "smods",
-            "stars": 1024,
+            "stars": 1025,
             "topics": []
           },
           "title": "Mods (Require Steamodded)",
@@ -5177,7 +5177,7 @@
                     "open_issues": 46,
                     "owner": "OceanRamen",
                     "repo": "Brainstorm",
-                    "stars": 131,
+                    "stars": 130,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -5645,7 +5645,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:36:31.601Z",
+    "last_updated": "2026-11-29T22:53:10.649Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Balatro Mods and Tools",
@@ -5657,7 +5657,7 @@
       "open_issues": 6,
       "owner": "jie65535",
       "repo": "awesome-balatro",
-      "stars": 1302,
+      "stars": 1303,
       "topics": [
         "awesome",
         "balatro"
