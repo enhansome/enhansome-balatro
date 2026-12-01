@@ -19,7 +19,7 @@
             "open_issues": 151,
             "owner": "blake502",
             "repo": "balatro-mobile-maker",
-            "stars": 1785,
+            "stars": 1784,
             "topics": [
               "android",
               "balatro",
@@ -132,8 +132,8 @@
             "id": 1026553083,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-23T21:01:23Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-30T03:16:20Z",
+            "open_issues": 8,
             "owner": "OptimusPi",
             "repo": "BalatroSeedOracle",
             "stars": 19,
@@ -347,6 +347,34 @@
         },
         {
           "node_type": "item",
+          "title": "endless-loop-music",
+          "description": "Browser demo of why Balatro's music never sounds like a loop: five synced tracks that switch with Blind, Shop and Boss Blind, the 0.7× slowdown and the Game Over tape stop, checked against the game's source. Original music synthesized in Web Audio, no game assets. Source. by @JonasJoe233",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Why Balatro's music never feels like a loop: the mechanism rebuilt from the source in Web Audio, plus a zero-dependency module for homepage music that bends with your mouse.",
+            "homepage": "https://jonasjoe233.github.io/endless-loop-music/",
+            "id": 1468575631,
+            "language": "HTML",
+            "license": "MIT",
+            "last_commit": "2026-11-30T07:08:11Z",
+            "open_issues": 0,
+            "owner": "JonasJoe233",
+            "repo": "endless-loop-music",
+            "stars": 4,
+            "topics": [
+              "balatro",
+              "creative-coding",
+              "generative-music",
+              "javascript",
+              "personal-website",
+              "web-audio"
+            ]
+          },
+          "first_seen": "2026-11-25T01:03:49.665Z"
+        },
+        {
+          "node_type": "item",
           "title": "JokerDeck",
           "description": "A mod manager for Balatro with mod browsing, one-click install, instant enable/disable on browser and locally, dependency detection and more. by @Ch3rryC0d3r",
           "children": [],
@@ -371,34 +399,6 @@
             ]
           },
           "first_seen": "2026-08-29T00:41:35.075Z"
-        },
-        {
-          "node_type": "item",
-          "title": "endless-loop-music",
-          "description": "Browser demo of why Balatro's music never sounds like a loop: five synced tracks that switch with Blind, Shop and Boss Blind, the 0.7× slowdown and the Game Over tape stop, checked against the game's source. Original music synthesized in Web Audio, no game assets. Source. by @JonasJoe233",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Why Balatro's music never feels like a loop: the mechanism rebuilt from the source in Web Audio, plus a zero-dependency module for homepage music that bends with your mouse.",
-            "homepage": "https://jonasjoe233.github.io/endless-loop-music/",
-            "id": 1468575631,
-            "language": "HTML",
-            "license": "MIT",
-            "last_commit": "2026-11-24T11:40:00Z",
-            "open_issues": 0,
-            "owner": "JonasJoe233",
-            "repo": "endless-loop-music",
-            "stars": 3,
-            "topics": [
-              "balatro",
-              "creative-coding",
-              "generative-music",
-              "javascript",
-              "personal-website",
-              "web-audio"
-            ]
-          },
-          "first_seen": "2026-11-25T01:03:49.665Z"
         },
         {
           "node_type": "item",
@@ -479,11 +479,11 @@
             "id": 727742435,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T11:36:42Z",
+            "last_commit": "2026-12-01T02:25:27Z",
             "open_issues": 118,
             "owner": "Steamodded",
             "repo": "smods",
-            "stars": 1025,
+            "stars": 1024,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:35.075Z"
@@ -504,7 +504,7 @@
             "open_issues": 41,
             "owner": "ethangreen-dev",
             "repo": "lovely-injector",
-            "stars": 634,
+            "stars": 635,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:35.075Z"
@@ -4401,11 +4401,11 @@
             "id": 727742435,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T11:36:42Z",
+            "last_commit": "2026-12-01T02:25:27Z",
             "open_issues": 118,
             "owner": "Steamodded",
             "repo": "smods",
-            "stars": 1025,
+            "stars": 1024,
             "topics": []
           },
           "title": "Mods (Require Steamodded)",
@@ -5634,7 +5634,7 @@
             "open_issues": 41,
             "owner": "ethangreen-dev",
             "repo": "lovely-injector",
-            "stars": 634,
+            "stars": 635,
             "topics": []
           },
           "title": "Mods (Require Lovely)",
@@ -5645,7 +5645,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:53:10.649Z",
+    "last_updated": "2026-12-01T07:16:38.826Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Balatro Mods and Tools",
@@ -5657,7 +5657,7 @@
       "open_issues": 6,
       "owner": "jie65535",
       "repo": "awesome-balatro",
-      "stars": 1303,
+      "stars": 1304,
       "topics": [
         "awesome",
         "balatro"
