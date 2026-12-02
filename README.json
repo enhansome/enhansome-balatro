@@ -19,7 +19,7 @@
             "open_issues": 151,
             "owner": "blake502",
             "repo": "balatro-mobile-maker",
-            "stars": 1784,
+            "stars": 1786,
             "topics": [
               "android",
               "balatro",
@@ -101,6 +101,30 @@
         },
         {
           "node_type": "item",
+          "title": "Balatrolator",
+          "description": "Score calculator for Balatro. by @kleinfreund",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Balatro calculator ",
+            "homepage": "https://balatrolator.com/",
+            "id": 763729206,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-28T11:14:22Z",
+            "open_issues": 0,
+            "owner": "kleinfreund",
+            "repo": "balatrolator",
+            "stars": 20,
+            "topics": [
+              "balatro",
+              "calculator"
+            ]
+          },
+          "first_seen": "2026-08-29T00:41:35.075Z"
+        },
+        {
+          "node_type": "item",
           "title": "BalatroWebSiteTemplate",
           "description": "Use web pages to show your Jokers. like this. by @notmario",
           "children": [],
@@ -140,30 +164,6 @@
             "topics": [
               "balatro",
               "balatro-tools"
-            ]
-          },
-          "first_seen": "2026-08-29T00:41:35.075Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Balatrolator",
-          "description": "Score calculator for Balatro. by @kleinfreund",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Balatro calculator ",
-            "homepage": "https://balatrolator.com/",
-            "id": 763729206,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-28T11:14:22Z",
-            "open_issues": 0,
-            "owner": "kleinfreund",
-            "repo": "balatrolator",
-            "stars": 19,
-            "topics": [
-              "balatro",
-              "calculator"
             ]
           },
           "first_seen": "2026-08-29T00:41:35.075Z"
@@ -479,8 +479,8 @@
             "id": 727742435,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T02:25:27Z",
-            "open_issues": 118,
+            "last_commit": "2026-12-01T22:06:55Z",
+            "open_issues": 120,
             "owner": "Steamodded",
             "repo": "smods",
             "stars": 1024,
@@ -749,7 +749,7 @@
                     "open_issues": 9,
                     "owner": "betmma",
                     "repo": "my_balatro_mods",
-                    "stars": 51,
+                    "stars": 52,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -1078,7 +1078,7 @@
                     "open_issues": 19,
                     "owner": "itayfeder",
                     "repo": "Codex-Arcanum",
-                    "stars": 59,
+                    "stars": 60,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -1498,7 +1498,7 @@
                     "open_issues": 9,
                     "owner": "larswijn",
                     "repo": "CardSleeves",
-                    "stars": 146,
+                    "stars": 147,
                     "topics": [
                       "balatro",
                       "lovely",
@@ -2907,7 +2907,7 @@
                     "open_issues": 9,
                     "owner": "betmma",
                     "repo": "my_balatro_mods",
-                    "stars": 51,
+                    "stars": 52,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -2953,7 +2953,7 @@
                     "open_issues": 1,
                     "owner": "crmykybord",
                     "repo": "Sculio",
-                    "stars": 25,
+                    "stars": 26,
                     "topics": [
                       "balatro",
                       "balatro-mod",
@@ -4311,7 +4311,7 @@
                     "open_issues": 9,
                     "owner": "betmma",
                     "repo": "my_balatro_mods",
-                    "stars": 51,
+                    "stars": 52,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:41:35.075Z"
@@ -4401,8 +4401,8 @@
             "id": 727742435,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T02:25:27Z",
-            "open_issues": 118,
+            "last_commit": "2026-12-01T22:06:55Z",
+            "open_issues": 120,
             "owner": "Steamodded",
             "repo": "smods",
             "stars": 1024,
@@ -5198,7 +5198,7 @@
                     "open_issues": 2,
                     "owner": "kasimeka",
                     "repo": "balatro-typist-mod",
-                    "stars": 28,
+                    "stars": 29,
                     "topics": [
                       "balatro",
                       "keyboards",
@@ -5645,7 +5645,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:16:38.826Z",
+    "last_updated": "2026-12-02T14:07:33.101Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Balatro Mods and Tools",
